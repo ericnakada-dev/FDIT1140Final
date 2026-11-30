@@ -12,3 +12,5 @@ Instructions have looping animations.
 ## Exit Terminal Survey
 Navigate with bottom buttons.<br>
 Select response with radio buttons.
+## Figma Prototypes
+https://www.figma.com/design/1w7TID2FbZSAbPrRzTWxjo/1140_FinalAssignment_EricNakada_Prototype?node-id=0-1&t=BXTTCzRVg8aCJarz-1
