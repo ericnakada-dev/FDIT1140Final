@@ -9,6 +9,6 @@ Tap anywhere to close modals.<br><br>
 Modals will play sound.
 ## Robot Minigame Instructions
 Instructions have looping animations.
-##Exit Terminal Survey
+## Exit Terminal Survey
 Navigate with bottom buttons.<br>
 Select response with radio buttons.
