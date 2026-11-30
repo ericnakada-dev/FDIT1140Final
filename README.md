@@ -1,4 +1,4 @@
-# FDIT1140Final
+# FDIT 1140 Final Assignment: Neo Hastings Rehab Center
 ## Menu
 Please use the hamburger menu in the top left to navigate between the 3 code ups.
 ## Smart Watch
