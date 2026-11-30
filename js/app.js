@@ -1,4 +1,3 @@
-
 const interfaceButtons = document.querySelectorAll("[data-interface]");
 const interfaces = document.querySelectorAll(".interface");
 const menuToggle = document.getElementById("menuToggle");
