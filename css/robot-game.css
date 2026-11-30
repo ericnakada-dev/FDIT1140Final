@@ -5,7 +5,7 @@
   aspect-ratio: 16 / 9;
   margin: auto;
 
-  background-image: url("/assets/robot/instruction-panel.png");
+  background-image: url("assets/robot/instruction-panel.png");
   background-size: 100% 100%;
   background-repeat: no-repeat;
    border: 1px solid #333;
