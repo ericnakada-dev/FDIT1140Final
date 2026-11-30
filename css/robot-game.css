@@ -1,0 +1,35 @@
+.instruction-panel {
+  position: relative;
+  width: 85%;
+  max-width: 1920px;
+  aspect-ratio: 16 / 9;
+  margin: auto;
+
+  background-image: url("/assets/robot/instruction-panel.png");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+   border: 1px solid #333;
+}
+
+.instruction-video {
+  position: absolute;
+  width: 42%;
+  height: 42%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.video-one {
+   left: -4%;
+  top: 29%;
+}
+
+.video-two {
+  left: 29%;
+  top: 29%;
+}
+
+.video-three {
+  left: 62%;
+  top: 29%;
+}
